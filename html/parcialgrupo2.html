@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Pagina Principal">
+    <meta name="author" content="Isaac contreras pacheco">
+    <title>Parcial de Programación Web</title>
+    <style>
+    * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    }
+    body {
+    font-family: Arial, sans-serif;
+    background: #fff;
+    color: #333;
+    }
+    .hola {
+    position: relative;
+    height: 480px;
+    overflow: hidden;
+    background-image: url('../recursos/fondo.jpg');
+    background-size: cover;
+    background-position: center center;
+    background-repeat: no-repeat; 
+    }
+    
+    .hola .texto {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    width: 80%;
+    }
+    .hola .texto h1 {
+    font-size: 34px;
+    font-weight: 700;
+    color: #333;
+    margin-bottom: 12px;
+    line-height: 1.3;
+    }
+    .hola .texto p {
+    font-size: 14px;
+    color: #555;
+    margin-bottom: 22px;
+    }
+    .hola .texto a {
+    display: inline-block;
+    border: 1px solid #fff;
+    color: #fff;
+    padding: 10px 22px;
+    font-size: 11px;
+    }
+    .hola .texto a:hover {
+    background: #fff;
+    color: #333;
+    }
+    .bienvenido {
+    padding: 40px;
+    }
+    .bienvenido h2 {
+    font-size: 18px;
+    font-weight: 700;
+    margin-bottom: 10px;
+    }
+    .bienvenido p.desc {
+    font-size: 12px;
+    color: #888;
+    max-width: 450px;
+    margin-bottom: 30px;
+    }
+    .cachete {
+    display: table;
+    width: 100%;
+    border-collapse: collapse;
+    }
+    .trueno {
+    display: table-row;
+    }
+    .cerrado {
+    display: table-cell;
+    width: 33%;
+    padding: 8px;
+    vertical-align: top;
+    }
+    .cerrado img {
+    width: 100%;
+    height: 160px;
+    display: block;
+    }
+    .cerrado p.texto-card {
+    font-size: 12px;
+    color: #777;
+    margin-bottom: 8px;
+    margin-top: 6px;
+    }
+    .celda a.leer {
+    font-size: 12px;
+    color: #7bbfd4;
+    }
+    .texto-final {
+    padding: 40px;
+    text-align: center;
+    }
+    .texto-final p {
+    font-size: 12px;
+    color: #999;
+    line-height: 1.9;
+    max-width: 560px;
+    margin: 0 auto;
+    }
+    </style>
+</head>
+<body>
+    <div class="hola">
+        <div class="oscuro"></div>
+        <div class="texto">
+        <h1>Simple HTML Templates Free <br>Dowloaad</h1>
+        <p>Explore the world in any direction.</p>
+        <a href="#">DOWNLOAD FREE WEBSITE BUILDER...</a>
+        </div>
+    </div>
+
+
+    <div class="bienvenido"></div>
+    <h2>Our Journal</h2>
+    <p class="desc">Lorem ipsum dolor sit amet consectetur, adipisicing elit. Molestiae culpa, facere illum maiores optio quidem 
+        praesentium magnam in esse tenetur a minus magni? 
+        Architecto maxime odit vitae fuga, explicabo cupiditate.</p>
+
+        <div class="cachete">
+            <div class="trueno">
+            <div class="cerrado">
+                <p class="texto-card">Lorem, ipsum dolor sit amet consectetur adipisicing elit. Voluptates soluta veniam fuga dolores quisquam? Nisi, 
+                    ab dicta nostrum vel corporis nesciunt molestias ipsa, 
+                    sapiente alias omnis earum adipisci dolor dolores.</p>
+                    <a href="#" class="leer">Read More</a>
+            </div>
+            <div class="cerrado">
+                <img src="../recursos/montaña.jpg" alt="montaña">
+            </div>
+            <div class="cerrado">
+                <p class="texto-card">Lorem, ipsum dolor sit amet consectetur adipisicing elit. Voluptates soluta veniam fuga dolores quisquam? Nisi, 
+                    ab dicta nostrum vel corporis nesciunt molestias ipsa, 
+                    sapiente alias omnis earum adipisci dolor dolores.</p>
+                    <a href="#" class="leer">Read More</a>
+            </div>
+        </div>
+
+        <div class="trueno">
+            <div class="cerrado">
+                <img src="../recursos/granja.webp" alt="granja">
+            </div>
+            <div class="cerrado">
+                <p class="texto-card">
+                    Lorem ipsum dolor sit amet consectetur adipisicing elit. Officia expedita, veritatis doloribus sit obcaecati impedit accusamus, 
+                    fugiat provident, laborum temporibus a eum repudiandae cum corporis dignissimos autem debitis? Beatae, aperiam.
+                </p>
+                <a href="#" class="leer">Read More</a>
+            </div>
+            <div class="cerrado">
+                <img src="../recursos/playa.jpg" alt="playa">
+            </div>
+
+
+        </div>
+        
+        </div>
+
+        <div class="texto-final">
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Blanditiis laborum commodi facere recusandae cumque et, perspiciatis, 
+                ratione cupiditate officia consectetur accusamus laboriosam! Dicta sit, veniam nemo debitis cumque laudantium sequi.</p>
+        </div>
+</body>
+</html>
